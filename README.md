@@ -6,7 +6,11 @@
 
 **适用于已经激活的 VILTA-S / SE 和 ARM64 安卓手机。** 这是非官方项目，暂不提供 iOS 版。请保留旧手机上的应用和数据，不要重置云台或用本项目升级固件。
 
-[制作安装包](使用说明.md#构建-fvlocal)　·　[查看手柄大图](docs/controls.svg)　·　[连接与排查](使用说明.md#连接与排查)
+**[下载 FVLocal 2.4.5 安卓安装包（ARM64，约 138 MiB）](https://github.com/guehie/vilta-s-se-android/releases/download/fvlocal-v2.4.5/FVLocal-2.4.5-arm64.apk)**
+
+在手机上打开下载的 `FVLocal-2.4.5-arm64.apk` 即可安装。只需这一个文件，无需下载源码或单独复制扩展资源。
+
+[发布说明](https://github.com/guehie/vilta-s-se-android/releases/tag/fvlocal-v2.4.5)　·　[查看手柄大图](docs/controls.svg)　·　[连接与排查](使用说明.md#连接与排查)　·　[自行构建](使用说明.md#构建-fvlocal)
 
 ## 在 vivo X200 Pro 上能用到哪一步？
 
@@ -46,4 +50,4 @@
 
 **两种应用选一个即可。** 需要原来的云台取景和拨轮操作，优先选 FVLocal。希望使用 vivo 自带的镜头和影像处理，可以试用「云台相机」打开系统相机。系统相机能否响应蓝牙快门取决于手机和固件，拨轮变焦没有接入系统相机。
 
-本仓库提供构建工具和独立相机源码，不含 FVShare 原程序、原厂资源、重打包 APK 或签名密钥。请使用自己有权使用的存档。Freevision、VILTA 和 FVShare 等名称仅用于指明兼容设备和软件。
+Releases 提供基于 FVShare 2.4.5 制作的非官方离线安装包，保留原应用的相机逻辑及配套资源，使用独立包名和签名。源码目录仅包含构建工具、独立相机源码和文档。Freevision、VILTA 和 FVShare 等名称仅用于指明兼容设备和软件。
