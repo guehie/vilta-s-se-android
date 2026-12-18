@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="824" viewBox="0 0 1400 824" role="img" aria-labelledby="title desc">
+  <title id="title">VILTA-S / SE 手柄速查</title>
+  <desc id="desc">正面朝向自己。影像键在摇杆左下方，轻按对焦、深按拍照、长按录像。右下方设置键双击可切换侧边拨轮的变焦和曝光功能。</desc>
+  <defs>
+    <linearGradient id="shell">
+      <stop stop-color="#142832"/><stop offset=".05" stop-color="#304249"/><stop offset=".22" stop-color="#58686c"/>
+      <stop offset=".56" stop-color="#32494f"/><stop offset=".89" stop-color="#172c33"/><stop offset="1" stop-color="#41585c"/>
+    </linearGradient>
+    <linearGradient id="pad" x2=".24" y2="1"><stop stop-color="#42575c"/><stop offset=".4" stop-color="#192e35"/><stop offset="1" stop-color="#11242d"/></linearGradient>
+    <linearGradient id="edge" x2=".22" y2="1"><stop stop-color="#bac9c7"/><stop offset=".57" stop-color="#3d5157"/><stop offset="1" stop-color="#829394"/></linearGradient>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#789092"/></pattern>
+    <pattern id="wheel" width="4" height="7" patternUnits="userSpaceOnUse"><path d="M0 1h4" stroke="#6c8182" stroke-width="2"/></pattern>
+    <clipPath id="crop"><path d="M490 122h420v578H490z"/></clipPath>
+  </defs>
+  <path fill="#f4f6f2" d="M0 0h1400v824H0z"/>
+  <g fill="#122930" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="58" y="82" font-size="46" font-weight="bold">手柄按键速查</text>
+    <text x="1341" y="79" font-size="30" fill="#3e6566" text-anchor="end" letter-spacing="2">VILTA-S / SE  ·  FVLocal</text>
+    <path d="M58 122h1284" stroke="#becac5" stroke-width="2"/>
+    <g clip-path="url(#crop)">
+      <circle cx="700" cy="409" r="205" fill="#e5eeea"/>
+      <circle cx="700" cy="409" r="194" fill="none" stroke="#a0bab8" stroke-width="2" stroke-dasharray="2 12"/>
+      <rect x="556" y="455" width="42" height="91" rx="18" fill="#101f25"/>
+      <rect x="557" y="456" width="42" height="89" rx="17" fill="url(#wheel)"/>
+      <path d="M580 104h240v110q-10 73-5 160l5 365H580l5-365q4-87-5-160z" fill="url(#shell)"/>
+      <path d="M580 136h240v12H580zm2 51h236v7H582z" fill="#0d1d23"/>
+      <path d="M581 149h238M582 195h236" stroke="#b7c7c6" stroke-width="2"/>
+      <rect x="692" y="204" width="16" height="48" rx="8" fill="#101d24"/>
+      <rect x="695" y="207" width="10" height="20" rx="5" fill="#49d6ff"/>
+      <rect x="695" y="230" width="10" height="18" rx="5" fill="#c1ea89"/>
+      <path d="M614 743V349a86 86 0 0 1 172 0v394" fill="url(#pad)" stroke="#7f9496" stroke-width="3"/>
+      <circle cx="700" cy="348" r="65" fill="#0c1b22"/>
+      <circle cx="700" cy="348" r="59" fill="url(#edge)"/>
+      <circle cx="700" cy="348" r="55" fill="url(#pad)"/>
+      <circle cx="700" cy="348" r="48" fill="url(#dots)"/>
+      <circle cx="664" cy="438" r="31" fill="#09181e" stroke="#fcaa67" stroke-width="4"/>
+      <circle cx="664" cy="438" r="25" fill="url(#pad)"/>
+      <path d="M650 431h7l3-4h8l3 4h7v17h-28z" fill="none" stroke="#ffcc8f" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="664" cy="439" r="5" fill="none" stroke="#ffcc8f" stroke-width="2"/>
+      <circle cx="735" cy="472" r="31" fill="#09181e" stroke="#73edd0" stroke-width="3"/>
+      <circle cx="735" cy="472" r="25" fill="url(#pad)"/>
+      <circle cx="735" cy="472" r="10" fill="none" stroke="#d3f8f2" stroke-width="4"/>
+      <circle cx="735" cy="472" r="14" fill="none" stroke="#d3f8f2" stroke-width="6" stroke-dasharray="5 6"/>
+      <circle cx="700" cy="545" r="41" fill="#08161e" stroke="#788e8e" stroke-width="3"/>
+      <circle cx="700" cy="545" r="35" fill="url(#pad)"/>
+      <path d="M682 538a10 10 0 1 0 11 0m-5-6v12m16 10v-16l7 10 7-10v16" fill="none" stroke="#d4e2e0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M630 633h140m-140 12h140m-140 12h140m-140 12h140m-140 12h140" stroke="#091a21" stroke-width="3" opacity=".6"/>
+    </g>
+    <g fill="none" stroke="#5f8482" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M315 199h179l91 149h52M716 216h173l39-17h51M766 472h106l56-87h51M741 545h145l50 40h43M566 500l-77 83H316"/>
+      <path d="M320 390h181l55 48h78" stroke="#cb601c" stroke-width="3.5"/>
+    </g>
+    <g fill="#135c58">
+      <circle cx="636" cy="348" r="6"/><circle cx="716" cy="216" r="6"/><circle cx="766" cy="472" r="6"/>
+      <circle cx="741" cy="545" r="6"/><circle cx="565" cy="500" r="6"/><circle cx="633" cy="438" r="7" fill="#e87a2f"/>
+    </g>
+    <g font-size="36" font-weight="bold">
+      <text x="58" y="210">摇杆</text>
+      <text x="58" y="401" fill="#a54111">影像键</text>
+      <text x="58" y="594">侧边拨轮</text>
+      <text x="1000" y="210">连接指示灯</text>
+      <text x="1000" y="396">设置键</text>
+      <text x="1000" y="596">电源 / 模式键</text>
+    </g>
+    <g font-size="29" fill="#385559">
+      <text x="58" y="258">上下左右控制方向</text>
+      <text x="58" y="299">POV 模式下无效</text>
+      <text x="58" y="449">轻按对焦，深按拍照</text>
+      <text x="58" y="490"><tspan font-weight="bold" fill="#a54111">长按录像</tspan>，双击自拍</text>
+      <text x="58" y="642">自动模式调变焦或曝光</text>
+      <text x="1000" y="258">蓝灯常亮表示已连接</text>
+      <text x="1000" y="299">下方小灯显示模式</text>
+      <text x="1000" y="444">双击切换拨轮功能</text>
+      <text x="1000" y="485">长按退出手动模式</text>
+      <text x="1000" y="644">单击切跟随，三击回中</text>
+    </g>
+    <path d="M0 700h1400v124H0z" fill="#102b31"/>
+    <circle cx="82" cy="762" r="17" fill="#ff9568"/><circle cx="82" cy="762" r="25" fill="none" stroke="#ff9568" stroke-width="2"/>
+    <text x="135" y="774" font-size="34" font-weight="bold" fill="#fffaf2">录像时按住影像键，看到计时开始后松开。</text>
+    <text x="1340" y="773" font-size="28" fill="#8decd8" text-anchor="end">短按到底会切回拍照</text>
+  </g>
+</svg>
