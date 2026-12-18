@@ -1,0 +1,15 @@
+.DS_Store
+/安装包/
+*.apk
+*.apks
+*.xapk
+*.obb
+*.p12
+*.jks
+*.keystore
+*.pass
+*.pem
+*.key
+keys/
+local.properties
+__pycache__/
